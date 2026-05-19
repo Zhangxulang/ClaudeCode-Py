@@ -20,7 +20,7 @@
     "stream": true,
     "debug": false,
     "provider_config": {
-      "api_key": "457cb49c97874bb7922e42760c8867d7.TE5XdZPX08DwmX7j",
+      "api_key": "xxxxxx",
       "base_url": "https://api.z.ai/api/anthropic",
       "enable_streaming": true,
       "enable_cache": true
