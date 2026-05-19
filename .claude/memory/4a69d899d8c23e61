@@ -1,0 +1,9 @@
+{
+  "id": "4a69d899d8c23e61",
+  "file": "project_1779135708_03099cb1.json",
+  "content": "### Code Quality Standards\nYour output should demonstrate:\n\n- Clear, concise explanations of your thought process and decisions.\n- Well-structured code changes that maintain the existing architecture and patterns.\n- Proper error handling by checking for invalid or missing data.\n- Meaningful comments and documentation to aid readability and maintenance.\n- Consistency with existing code style.\n\n### Plan\n1. **Analysis**: Understand the requirements: Fetch JSON data, sort, filter, and aggregate base...",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-19T04:21:48.594636"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "3ee77fc2c11b0f64",
+  "file": "user_1779135662_d1d9c63d.json",
+  "content": "- file_read: If needed, you could use the file read tool to examine existing code or configuration files to understand how they're structured.\n\n- bash: You might need to execute some shell commands like navigating to directories, creating new files or directories, and running commands that manipulate your project's structure.",
+  "type": "user",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-19T04:21:02.659643"
+}

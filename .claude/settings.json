@@ -1,0 +1,49 @@
+{
+  "config_type": "base",
+  "agent": {
+    "name": "Claude Code Agent",
+    "description": "AI-powered code analysis and editing agent",
+    "provider": "anthropic",
+    "model": "glm-4.7-flash",
+    "max_tokens": 8192,
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "timeout": 120,
+    "max_iterations": 10,
+    "enable_tools": true,
+    "tool_names": [],
+    "enable_memory": true,
+    "memory_type": "user",
+    "memory_summary_limit": 20,
+    "enable_feedback": true,
+    "verbose": false,
+    "stream": true,
+    "debug": false,
+    "provider_config": {
+      "api_key": "457cb49c97874bb7922e42760c8867d7.TE5XdZPX08DwmX7j",
+      "base_url": "https://api.z.ai/api/anthropic",
+      "enable_streaming": true,
+      "enable_cache": true
+    }
+  },
+  "memory": {
+    "memory_type": "user",
+    "storage_dir": ".claude/memory",
+    "max_memories": 100,
+    "summary_limit": 20,
+    "compression_threshold": 50
+  },
+  "tools": {
+    "enable_tools": true,
+    "tool_whitelist": [],
+    "command_blacklist": [
+      "rm",
+      "rm -rf",
+      "chmod",
+      "chown",
+      "systemctl",
+      "docker",
+      "kill"
+    ]
+  }
+}

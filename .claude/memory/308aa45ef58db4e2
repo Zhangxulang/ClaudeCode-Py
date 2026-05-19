@@ -1,0 +1,9 @@
+{
+  "id": "308aa45ef58db4e2",
+  "file": "user_1779138141_bdff995f.json",
+  "content": "Command:\n\nPlease enter a valid command.\n\nThe API (Application Programming Interface) is the bridge that enables communication between different systems and languages.\n\nUse tools if needed to complete your task. Format: {\"tool_name\": \"tool_name\", \"parameters\": {...}}\nAfter using a tool, you will see the tool result. Use the results to continue your task or make decisions.\nAvailable: glob, file_write, file_read, bash\nCommand:\n\nPlease enter a valid command.\n\nThe API (Application Programming Interfa...",
+  "type": "user",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-19T05:02:21.872746"
+}

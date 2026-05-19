@@ -1,0 +1,9 @@
+{
+  "id": "620afb9bbbf1d550",
+  "file": "user_1779138927_fc8a8d89.json",
+  "content": "Your current code is:\n\n```\n# fib.py\n\ndef fibonacci(n):\n    if n <= 1:\n        return 0\n\n    # TO DO: Calculate and return the nth Fibonacci number\n    pass\n\nif __name__ == \"__main__\":\n    print(fibonacci(10))\n```\n\nWhat would you like to do?",
+  "type": "user",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-19T05:15:27.237894"
+}
