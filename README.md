@@ -130,6 +130,8 @@ The memory system automatically extracts and stores relevant information from co
 - **OpenAI**: GPT-4, GPT-3.5 models
 - **Ollama**: Local LLM deployment
 - **Gemini**: Google Gemini models
+- **DeepSeeek**: deepseek-v4-pro
+- **ZhipuAI**: glm-4.7-flash
 - **OpenRouter**: Multi-provider model access
 
 ## Development
