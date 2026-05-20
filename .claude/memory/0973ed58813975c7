@@ -1,0 +1,9 @@
+{
+  "id": "0973ed58813975c7",
+  "file": "project_1779307900_23a11c8d.json",
+  "content": "Here are a few examples of JSON function calls with their proper arguments:\n\n1. Remote Trigger:\n```\n{\"name\": \"remote_trigger\", \"parameters\": {\"method\": \"POST\", \"webhook_url\": \"https://example.com/webhook\", \"event_name\": \"test_event\"}}\n```\n\n2. LSP Interact:\n```\n{\"name\": \"lsp\", \"parameters\": {\"command\": \"textDocument/completion\", \"args\": [\"complete\", \"test.txt\"], \"cwd\": \"/home/user Projects\", \"server_name\": \"Language Server 1\", \"timeout\": 3000}}\n```\n\n3. MCP Interact:\n```\n{\"name\": \"mcp\", \"parameter...",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T04:11:40.273389"
+}

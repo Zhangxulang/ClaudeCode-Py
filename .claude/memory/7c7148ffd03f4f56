@@ -1,0 +1,9 @@
+{
+  "id": "7c7148ffd03f4f56",
+  "file": "project_1779306872_05689047.json",
+  "content": "Given the prompt \"Find files matching a pattern\", here is the JSON response:\n\n{\"name\": \"glob\", \"parameters\": {\"pattern\": \"*.py\", \"cwd\": \".\"}}\n\nThis will find all Python files (`*.py`) in the current working directory (`.`). If you want to find files in a different directory, replace `.` with the desired path.",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T03:54:32.657013"
+}

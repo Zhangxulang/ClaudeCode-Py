@@ -1,0 +1,9 @@
+{
+  "id": "0052507c521bad53",
+  "file": "project_1779307635_f7548ce5.json",
+  "content": "Here are some JSON function calls based on the provided functions:\n\n```\n{\"name\": \"web_fetch\", \"parameters\": {\"url\": \"https://www.example.com\"}}\n```\n\nThis fetches content from the specified URL.\n\n```\n{\"name\": \"file_edit\", \"parameters\": {\"edits\": \"[{\\\"new_text\\\": \\\"Hello World\\\", \\\"old_start\\\": 1, \\\"old_end\\\": 5, \\\"old_text\\\": \\\"World\\\"}]\", \"file_path\": \"/path/to/file.py\"}}\n```\n\nThis edits the specified file by replacing the word \"World\" with \"Hello World\".\n\n```\n{\"name\": \"glob\", \"parameters\": {\"pa...",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T04:07:15.087006"
+}

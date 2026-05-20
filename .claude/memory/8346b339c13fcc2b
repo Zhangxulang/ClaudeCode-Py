@@ -1,0 +1,9 @@
+{
+  "id": "8346b339c13fcc2b",
+  "file": "user_1779307191_ba44cabd.json",
+  "content": "Here is the JSON response for a function call with its proper arguments that best answers the given prompt:\n\n{\"name\": \"file_read\", \"parameters\": {\"file_path\": \"~/example.txt\"}} \n\nThis will read the contents of the file \"example.txt\" located at the user's home directory. If you want to read a specific range of lines, you can modify the `range` parameter like this: \n\n{\"name\": \"file_read\", \"parameters\": {\"file_path\": \"~/example.txt\", \"range\": {\"start\": 1, \"end\": 10}}}",
+  "type": "user",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T03:59:51.913833"
+}

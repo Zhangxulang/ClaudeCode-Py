@@ -1,0 +1,9 @@
+{
+  "id": "7a688d6a97b21285",
+  "file": "project_1779307769_575c6dce.json",
+  "content": "To find files matching a pattern, you can use the glob function with the following arguments:\n\n{\"name\": \"glob\", \"parameters\": {\"pattern\": \"*.py\"}}",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T04:09:29.574828"
+}

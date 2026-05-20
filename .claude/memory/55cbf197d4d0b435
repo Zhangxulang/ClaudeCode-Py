@@ -1,0 +1,9 @@
+{
+  "id": "55cbf197d4d0b435",
+  "file": "project_1779307640_98d819bd.json",
+  "content": "Given the prompt \"Find files matching a pattern\", here is the JSON response:\n\n{\"name\": \"glob\", \"parameters\": {\"pattern\": \"*.py\", \"cwd\": \".\"}}\n\nThis will find all Python files in the current working directory. The `cwd` parameter specifies the starting directory for the search.",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T04:07:20.485876"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "7f6af9d85f1a442a",
+  "file": "project_1779307209_46e036a3.json",
+  "content": "Here are the JSON responses for each function call:\n\n**Remote Trigger**\n{\"name\": \"remote_trigger\", \"parameters\": {\"webhook_url\": \"https://example.com/webhook\", \"event_name\": \"test_event\", \"method\": \"POST\", \"timeout\": 30}}\n\n**Language Server Protocol (LSP)**\n{\"name\": \"lsp\", \"parameters\": {\"command\": \"textDocument/documentSymbol\", \"server_name\": \"language-server\", \"cwd\": \"/path/to/project\", \"timeout\": 10}}\n\n**Model Context Protocol (MCP)**\n{\"name\": \"mcp\", \"parameters\": {\"method\": \"get_model\", \"ser...",
+  "type": "project",
+  "tags": [],
+  "relevance_score": 0.0,
+  "created_at": "2026-05-21T04:00:09.048563"
+}
