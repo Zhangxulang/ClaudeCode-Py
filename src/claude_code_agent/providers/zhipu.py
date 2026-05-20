@@ -64,9 +64,31 @@ class ZhipuProvider(LLMProvider):
         converted_messages = []
 
         for msg in messages:
+            content = msg.content
+            # 如果 content 是列表，转换为字符串
+            if isinstance(content, list):
+                content_str = ""
+                for block in content:
+                    if isinstance(block, str):
+                        content_str += block
+                    else:
+                        # 尝试获取 block 的 text 或转换为字典
+                        if hasattr(block, 'text'):
+                            content_str += block.text
+                        elif hasattr(block, 'to_dict'):
+                            # 如果有 to_dict 方法，转换为字典后格式化为字符串
+                            block_dict = block.to_dict()
+                            content_str += str(block_dict)
+                        else:
+                            # 默认转换为字符串
+                            content_str += str(block)
+                content = content_str
+            elif content is None:
+                content = ""
+
             converted_messages.append({
                 "role": msg.role,
-                "content": msg.content
+                "content": content
             })
 
         return converted_messages

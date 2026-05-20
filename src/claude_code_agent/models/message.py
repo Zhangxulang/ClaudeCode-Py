@@ -70,12 +70,14 @@ class ToolResultBlock:
         self,
         tool_use_id: str,
         content: Any = None,
-        is_error: bool = False
+        is_error: bool = False,
+        metadata: Optional[dict] = None
     ):
         self.type = ContentType.TOOL_RESULT
         self.tool_use_id = tool_use_id
         self.content = content
         self.is_error = is_error
+        self.metadata = metadata or {}
 
     @classmethod
     def create(cls, tool_use_id: str, content: Any, is_error: bool = False) -> "ToolResultBlock":

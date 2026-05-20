@@ -412,10 +412,11 @@ class AgentLoop:
 
         # 添加到最新消息
         latest_message = enhanced_messages[-1]
+        message_metadata = getattr(latest_message, 'metadata', {})
         if isinstance(latest_message.content, str):
             enhanced_messages[-1] = AssistantMessage(
                 content=latest_message.content + tool_info,
-                metadata=latest_message.metadata
+                metadata=message_metadata
             )
         else:
             # 如果是 content blocks，转换为字符串后拼接
@@ -428,7 +429,7 @@ class AgentLoop:
                     content_str += getattr(block, 'text', str(block))
             enhanced_messages[-1] = AssistantMessage(
                 content=content_str + tool_info,
-                metadata=latest_message.metadata
+                metadata=message_metadata
             )
 
         return enhanced_messages

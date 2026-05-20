@@ -75,7 +75,7 @@ class ToolPermissionContext:
                             return block.name
 
         # 默认使用默认模型
-        from src.config.settings import get_settings
+        from claude_code_agent.config.settings import get_settings
         try:
             return get_settings().model
         except:

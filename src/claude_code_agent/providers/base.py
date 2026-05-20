@@ -1,5 +1,5 @@
 """LLM Provider 基类定义"""
-from typing import Any, Dict, List, Optional, AsyncGenerator
+from typing import Any, Dict, List, Optional, AsyncGenerator, Union
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 
@@ -49,21 +49,21 @@ class LLMProviderConfig:
 class Message:
     """LLM 消息"""
     role: str
-    content: str
+    content: Union[str, List[Dict[str, Any]]]  # 修改为支持列表
     metadata: Dict[str, Any] = field(default_factory=dict)
 
     @classmethod
-    def system(cls, content: str, **kwargs) -> "Message":
+    def system(cls, content: Union[str, List[Dict[str, Any]]], **kwargs) -> "Message":
         """创建系统消息"""
         return cls(role="system", content=content, **kwargs)
 
     @classmethod
-    def user(cls, content: str, **kwargs) -> "Message":
+    def user(cls, content: Union[str, List[Dict[str, Any]]], **kwargs) -> "Message":
         """创建用户消息"""
         return cls(role="user", content=content, **kwargs)
 
     @classmethod
-    def assistant(cls, content: str, **kwargs) -> "Message":
+    def assistant(cls, content: Union[str, List[Dict[str, Any]]], **kwargs) -> "Message":
         """创建助手消息"""
         return cls(role="assistant", content=content, **kwargs)
 

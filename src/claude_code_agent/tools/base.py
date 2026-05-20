@@ -150,7 +150,6 @@ class BaseTool(ABC):
             cwd=self.permission_context.cwd if self.permission_context else "/",
             permission_context=self.permission_context,
             messages=self.permission_context.messages if self.permission_context else [],
-            abort_signal=self.permission_context.abort_signal if self.permission_context else None,
         )
 
     def set_progress(

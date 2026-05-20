@@ -184,7 +184,8 @@ class AgentContext:
         self.messages.append(ToolResultBlock(
             tool_use_id=tool_call.id,
             content=tool_result.content,
-            is_error=not tool_result.success
+            is_error=not tool_result.success,
+            metadata={}
         ))
         logger.debug(f"✅ Added tool result to history")
 

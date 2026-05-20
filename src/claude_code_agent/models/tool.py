@@ -77,7 +77,6 @@ class ToolExecutionContext:
         cwd: str = "/",
         permission_context: Optional[Any] = None,
         messages: Optional[List[Any]] = None,
-        abort_signal: Optional[Any] = None,
         tool_use_id: Optional[str] = None,
         on_progress: Optional[Callable[[ToolProgress], None]] = None,
         metadata: Optional[Dict[str, Any]] = None
@@ -86,7 +85,6 @@ class ToolExecutionContext:
         self.cwd = cwd
         self.permission_context = permission_context
         self.messages = messages or []
-        self.abort_signal = abort_signal
         self.tool_use_id = tool_use_id
         self.on_progress = on_progress
         self.metadata = metadata or {}
@@ -281,11 +279,10 @@ class BaseTool:
     ) -> ToolExecutionContext:
         """获取执行上下文"""
         return ToolExecutionContext(
-            model=self.permission_context.get_model() if self.permission_context else self.permission_context.model,
-            cwd=self.permission_context.cwd if self.permission_context else self.permission_context.cwd,
+            model=self.permission_context.get_model() if self.permission_context else "claude-sonnet-4",
+            cwd=self.permission_context.cwd if self.permission_context else "/",
             permission_context=self.permission_context,
             messages=self.permission_context.messages if self.permission_context else [],
-            abort_signal=self.permission_context.abort_signal if self.permission_context else None,
         )
 
     def set_progress(

@@ -121,9 +121,6 @@ class ToolDispatcher:
             )
             result.duration_ms = duration_ms
 
-        # 6. 记录工具使用
-        context.add_message(context.get_message_by_uuid(context.tool_use_id))
-
         # 7. 执行后处理钩子
         for handler in self._post_execute_handlers:
             try:

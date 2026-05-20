@@ -93,7 +93,7 @@ def run(
     # 确定最终使用的 provider 和 model
     # 如果用户传了非默认值，说明是显式指定 -> 用命令行值
     # 否则回退到环境变量，环境变量也没有则用代码默认值
-    actual_provider = provider if provider != "anthropic" else (env_provider or "anthropic")
+    actual_provider = (provider if provider != "anthropic" else (env_provider or "anthropic")).lower()
     actual_model = model if model != "claude-sonnet-4-5-20251001" else (env_model or "claude-sonnet-4-5-20251001")
 
     # 根据 actual_provider 动态选择 API key 环境变量

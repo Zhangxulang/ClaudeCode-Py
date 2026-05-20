@@ -43,7 +43,7 @@ class Memory(BaseModel):
     @property
     def path(self) -> str:
         """获取路径"""
-        from src.config.settings import get_settings
+        from claude_code_agent.config.settings import get_settings
         base_dir = get_settings().auto_memory_dir
         return f"{base_dir}/{self.file}"
 
